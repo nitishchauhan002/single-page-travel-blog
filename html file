@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Travel Blog</title>
+</head>
+<body>
+  <h1>Travel Blog</h1>
+  <p>Welcome to my travel blog, where I share my adventures and experiences from around the world.</p>
+  
+  <h2>Top 5 Destinations</h2>
+  <table border="1">
+    <tr>
+      <th>Destination</th>
+      <th>Country</th>
+      <th>Rating</th>
+    </tr>
+    <tr>
+      <td>Paris</td>
+      <td>France</td>
+      <td>5/5</td>
+    </tr>
+    <tr>
+      <td>Rome</td>
+      <td>Italy</td>
+      <td>4.5/5</td>
+    </tr>
+    <tr>
+      <td>Barcelona</td>
+      <td>Spain</td>
+      <td>4.5/5</td>
+    </tr>
+    <tr>
+      <td>Amsterdam</td>
+      <td>Netherlands</td>
+      <td>4/5</td>
+    </tr>
+    <tr>
+      <td>Berlin</td>
+      <td>Germany</td>
+      <td>4/5</td>
+    </tr>
+  </table>
+  
+  <h2>Featured Destination: Paris</h2>
+  <img src="eiffel tower.jpg" alt="Eiffel Tower in Paris" width="400" height="300">
+  
+  <p>For more travel inspiration, visit <a href="https://www.lonelyplanet.com/">Lonely Planet</a>.</p>
+</body>
+</html>
